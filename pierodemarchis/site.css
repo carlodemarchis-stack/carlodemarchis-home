@@ -159,3 +159,4 @@ img { display: block; max-width: 100%; height: auto; }
 .insert .more { font-size: 14px; border-bottom: 1px solid currentColor; }
 .insert:hover .more { color: var(--mute); }
 @media (max-width: 640px) { .insert { grid-template-columns: 1fr; gap: 16px; } }
+.card .ph-top img { object-position: 50% 10%; }
