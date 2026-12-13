@@ -48,6 +48,7 @@
       h += ' <span class="st">· <a href="' + B + "storie/" + p.sl + '/">' + esc(p.st) + "</a></span>";
     if (p.g && p.g.length) h += '<br><span class="gl">Sul giornale: ' + p.g.map(function (x) {
       return '<a href="' + esc(x.u) + '" target="_blank" rel="noopener">' + esc(x.l) + " ↗</a>"; }).join(" · ") + "</span>";
+    if (p.x) h += '<br><span class="gl">' + esc(p.x.l) + ': <a href="' + esc(p.x.u) + '" target="_blank" rel="noopener">scheda ↗</a></span>';
     cap.innerHTML = h; num.textContent = (cur + 1) + " / " + ls.length;
     var wasOpen = lb.classList.contains("on");
     lb.classList.add("on"); document.documentElement.style.overflow = "hidden";
