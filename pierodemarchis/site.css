@@ -138,3 +138,10 @@ img { display: block; max-width: 100%; height: auto; }
   .giornale li { grid-template-columns: 1fr; gap: 4px; padding: 18px 0; }
   .giornale .gy:empty { display: none; }
 }
+.gfil button span { color: var(--mute); margin-left: 3px; font-size: 12px; }
+.gfil button[aria-pressed="true"] span { color: rgba(255,255,255,.7); }
+.gfil { padding-bottom: 10px; }
+.gfil2 { padding-bottom: 18px; }
+.gfil2 button { font-size: 12px; padding: 5px 11px; }
+.giornale .gt { color: var(--ink); }
+.giornale li[hidden] { display: none; }
