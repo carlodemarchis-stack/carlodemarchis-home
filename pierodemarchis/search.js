@@ -52,7 +52,10 @@
     var low = norm(text), at = 0;
     for (var i = 0; i < toks.length; i++) { var k = low.indexOf(toks[i]); if (k >= 0) { at = k; break; } }
     var a = Math.max(0, Math.min(at - len / 3, text.length - len)), part = text.slice(a, a + len);
-    if (a > 0) part = "…" + part.replace(/^\S*\s/, "");
+    if (a > 0) {  // start at a sentence if one begins before the match, else after the cut word
+      var dot = part.search(/[.;:!?»]\s+\S/);
+      part = "…" + (dot >= 0 && dot < at - a ? part.slice(dot + 1).replace(/^\s+/, "") : part.replace(/^\S*\s/, ""));
+    }
     if (a + len < text.length) part = part.replace(/\s\S*$/, "") + "…";
     return part;
   }
