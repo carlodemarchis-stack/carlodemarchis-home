@@ -152,3 +152,10 @@ img { display: block; max-width: 100%; height: auto; }
 .gph span { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--mute); margin-right: 4px; }
 .gph a { display: block; }
 .gph img { height: 64px; width: auto; display: block; }
+.insert { display: grid; grid-template-columns: 3fr 2fr; gap: clamp(24px, 4vw, 56px); align-items: center; color: inherit; text-decoration: none; }
+.insert .ph img { width: 100%; height: auto; display: block; }
+.wrap .insert h2 { text-transform: none; color: var(--ink); font-weight: 700; font-size: clamp(30px, 4vw, 48px); line-height: 1.05; margin: 6px 0 16px; letter-spacing: -.01em; }
+.insert p:not(.kicker) { font-family: var(--serif, Georgia, serif); font-size: 17px; line-height: 1.55; margin: 0 0 18px; }
+.insert .more { font-size: 14px; border-bottom: 1px solid currentColor; }
+.insert:hover .more { color: var(--mute); }
+@media (max-width: 640px) { .insert { grid-template-columns: 1fr; gap: 16px; } }
