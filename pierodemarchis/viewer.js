@@ -89,6 +89,10 @@
   chips.forEach(function (c) { c.onclick = function () { applyFilter(c.getAttribute("data-s")); hash(); }; });
 
   window.addEventListener("popstate", function () { if (lb && lb.classList.contains("on")) close(true); });
+  // the search panel opens a picture of this same page by setting the hash
+  window.addEventListener("hashchange", function () {
+    var m = location.hash.match(/[#&]f=([^&]+)/); if (m && byId[m[1]] !== undefined) openId(decodeURIComponent(m[1]));
+  });
 
   // restore from hash
   var q = {}; location.hash.slice(1).split("&").forEach(function (kv) { var p = kv.split("="); if (p[1]) q[p[0]] = decodeURIComponent(p[1]); });
