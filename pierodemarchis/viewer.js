@@ -46,6 +46,8 @@
     if (p.cap && p.cap !== p.title) h += "<br>" + esc(p.cap);
     if (p.sl && location.pathname.indexOf("/storie/" + p.sl + "/") < 0)
       h += ' <span class="st">· <a href="' + B + "storie/" + p.sl + '/">' + esc(p.st) + "</a></span>";
+    if (p.g && p.g.length) h += '<br><span class="gl">Sul giornale: ' + p.g.map(function (x) {
+      return '<a href="' + esc(x.u) + '" target="_blank" rel="noopener">' + esc(x.l) + " ↗</a>"; }).join(" · ") + "</span>";
     cap.innerHTML = h; num.textContent = (cur + 1) + " / " + ls.length;
     var wasOpen = lb.classList.contains("on");
     lb.classList.add("on"); document.documentElement.style.overflow = "hidden";

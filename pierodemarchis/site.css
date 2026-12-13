@@ -145,3 +145,10 @@ img { display: block; max-width: 100%; height: auto; }
 .gfil2 button { font-size: 12px; padding: 5px 11px; }
 .giornale .gt { color: var(--ink); }
 .giornale li[hidden] { display: none; }
+.gl { font-size: 13px; color: var(--mute); }
+.gl a { text-decoration: underline; text-underline-offset: 3px; }
+.lb .cap .gl, .lb .cap .gl a { color: #b5b5b5; }
+.gph { display: flex; align-items: center; gap: 6px; margin: 4px 0 10px; flex-wrap: wrap; }
+.gph span { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--mute); margin-right: 4px; }
+.gph a { display: block; }
+.gph img { height: 64px; width: auto; display: block; }
